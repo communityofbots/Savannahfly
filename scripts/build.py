@@ -466,7 +466,7 @@ def layout(title: str, description: str, current: str, body: str, extra_head: st
   </main>
   <section class="cta-band">
     <div class="wrap">
-      <h2>Book a trip with Capt. Scott Wagner</h2>
+      <h2>Call me and let’s go fishing</h2>
       <p>Call {PHONE_DISPLAY} or email {EMAIL}. Half day $400. Full day $500.</p>
       <div class="actions">
         <a class="btn btn-green" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a>
@@ -495,7 +495,7 @@ def layout(title: str, description: str, current: str, body: str, extra_head: st
         <a href="/videos/">Videos</a></p>
       </div>
     </div>
-    <div class="wrap footer-bottom">© {datetime.now().year} Savannah Fly Fishing Charters. Guided fly fishing and light tackle on the lowcountry coast.</div>
+    <div class="wrap footer-bottom">© {datetime.now().year} Savannah Fly Fishing Charters. Fly fishing and light tackle on the lowcountry coast.</div>
   </footer>
 </body>
 </html>
@@ -597,7 +597,7 @@ def build_home(image_map: dict, posts: list[dict]) -> None:
       <div class="wrap hero-inner">
         <p class="kicker">Savannah · Tybee · Hilton Head · Beaufort</p>
         <h1>Shallow water fly fishing on the lowcountry coast</h1>
-        <p>Guided fly fishing and sight fishing with Capt. Scott Wagner. Half day $400. Full day $500. Call {PHONE_DISPLAY}.</p>
+        <p>I guide fly fishing and sight fishing around Savannah, Tybee, Hilton Head, and Beaufort. Half day $400. Full day $500. Call {PHONE_DISPLAY}.</p>
         <div class="hero-actions">
           <a class="btn btn-green" href="/contact/">Book a Trip</a>
           <a class="btn btn-outline" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a>
@@ -619,7 +619,7 @@ def build_home(image_map: dict, posts: list[dict]) -> None:
         <div>
           <p class="kicker">The fishery</p>
           <h2>Redfish, tarpon, and skinny water around Savannah</h2>
-          <p class="lede">Capt. Scott fishes Savannah, Tybee Island, Hilton Head, and Beaufort. Most days are built around shallow-water sight fishing, with light tackle spinning available when wind makes the fly rod tough.</p>
+          <p class="lede">I fish Savannah, Tybee Island, Hilton Head, and Beaufort. Most days we are sight fishing the shallows. When the wind makes the fly tough, we spin.</p>
           <div class="actions">
             <a class="btn btn-navy" href="/fishing-savannah/">Fishing Savannah</a>
             <a class="btn btn-ghost" href="/trips/">Trips and rates</a>
@@ -695,7 +695,7 @@ def build_home(image_map: dict, posts: list[dict]) -> None:
         ROOT / "index.html",
         layout(
             "Savannah Fly Fishing Charters",
-            "Guided fly fishing and shallow-water sight fishing with Capt. Scott Wagner in Savannah, Tybee Island, Hilton Head, and Beaufort. Call 912-308-3700.",
+            "I guide fly fishing and shallow-water sight fishing around Savannah, Tybee Island, Hilton Head, and Beaufort. Call 912-308-3700.",
             "/",
             body,
         ),
@@ -709,7 +709,7 @@ def build_trips(image_map: dict) -> None:
       <div class="wrap">
         <p class="kicker">Trips and rates</p>
         <h1>You will not feel like you wasted money</h1>
-        <p class="lede">Guided fly fishing and shallow-water sight fishing, with light tackle when the wind calls for it. Book by phone, email, or the contact form.</p>
+        <p class="lede">Fly fishing and shallow-water sight fishing. When the wind is up, we spin. Call, email, or use the contact form to book.</p>
       </div>
     </section>
     <section class="section">
@@ -731,9 +731,9 @@ def build_trips(image_map: dict) -> None:
         <div>
           <h2>What a trip is built around</h2>
           <div class="prose">
-            <p>Capt. Scott guides fly fishing and shallow-water sight fishing around Savannah, Tybee Island, Hilton Head, and Beaufort. Light-tackle spinning with artificial lures is also used, particularly when it is windy.</p>
+            <p>I guide fly fishing and shallow-water sight fishing around Savannah, Tybee Island, Hilton Head, and Beaufort. When it is windy, we fish light tackle with artificials.</p>
             <p>What you will not get from me in a charter, is a quick ride to the nearest beat up flats and back at the dock in exactly in 4hours. My half days run long, because 4 hours is just not long enough to fish. You will get a quality fishing trip to areas that the fish are easier to fool.</p>
-            <p>Booking is by phone at <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a>, email at <a href="mailto:{EMAIL}">{EMAIL}</a>, or the contact form. No online checkout is published.</p>
+            <p>Call <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a>, email <a href="mailto:{EMAIL}">{EMAIL}</a>, or use the contact form.</p>
           </div>
           <div class="actions">
             <a class="btn btn-green" href="tel:{PHONE_TEL}">Call to book</a>
@@ -748,7 +748,7 @@ def build_trips(image_map: dict) -> None:
         ROOT / "trips" / "index.html",
         layout(
             "Trips and Rates",
-            "Half day $400 for 4 to 6 hours. Full day $500 for 8+ hours. Guided fly fishing with Capt. Scott Wagner. Call 912-308-3700.",
+            "Half day $400 for 4 to 6 hours. Full day $500 for 8+ hours. Call 912-308-3700 to book a fly fishing trip.",
             "/trips/",
             body,
         ),
@@ -763,7 +763,7 @@ def build_fishing(image_map: dict) -> None:
       <div class="wrap">
         <p class="kicker">The lowcountry</p>
         <h1>Fishing Savannah</h1>
-        <p class="lede">Species, waters, and seasons around Savannah, Tybee Island, Hilton Head, and Beaufort. The fish move with tide, wind, and water temperature, so a day on the water is planned around what is actually showing.</p>
+        <p class="lede">I fish Savannah, Tybee Island, Hilton Head, and Beaufort. The fish move with the tide, the wind, and the water temperature, so we go where they are showing.</p>
       </div>
     </section>
     <section class="section">
@@ -771,8 +771,8 @@ def build_fishing(image_map: dict) -> None:
         <div>
           <h2>Waters</h2>
           <div class="prose">
-            <p>Trips cover waters around Savannah, Tybee Island, Hilton Head, and Beaufort, plus the wider Georgia and South Carolina coast. Scott’s reports also name Turtle Island, Little Tybee, and the Wright River rice canals as places he fishes for redfish and trout.</p>
-            <p>The work is shallow-water sight fishing: marsh edges, oyster bars, and skinny water where fish can be seen before the cast.</p>
+            <p>I fish Savannah, Tybee Island, Hilton Head, Beaufort, and the Georgia and South Carolina coast around them. Turtle Island and Little Tybee are good water for reds. When the cooler weather hits, I head up the Wright River. The rice canals there hold reds, trout, and flounder.</p>
+            <p>Most days we are sight fishing. Marsh edges, oyster bars, and skinny water where you see the fish before the cast.</p>
           </div>
         </div>
         <div>{picture_html(marsh, "Marsh creek on the lowcountry coast", "(max-width: 800px) 100vw, 520px") if marsh else ""}</div>
@@ -780,14 +780,14 @@ def build_fishing(image_map: dict) -> None:
     </section>
     <section class="section section-alt">
       <div class="wrap">
-        <div class="section-head"><div><p class="kicker">Species</p><h2>What shows up in the reports</h2></div></div>
+        <div class="section-head"><div><p class="kicker">Species</p><h2>What we fish for</h2></div></div>
         <div class="species-grid">
-          <article class="species-card"><div class="card-body"><h3>Redfish</h3><p>Tailing fish in inches of water, and bull reds on windy days.</p></div></article>
-          <article class="species-card"><div class="card-body"><h3>Tarpon</h3><p>Summer reports track tarpon settling in, crashing bait, and getting ready for the swim south in September.</p></div></article>
-          <article class="species-card"><div class="card-body"><h3>Trout</h3><p>Cooler months and the Wright River show up in reports of trout, including fish taken upriver in the rice canals.</p></div></article>
-          <article class="species-card"><div class="card-body"><h3>Jacks</h3><p>Scott has called big jacks on poppers some of the best topwater fishing around Savannah and Hilton Head.</p></div></article>
-          <article class="species-card"><div class="card-body"><h3>Cobia</h3><p>Spring and early summer reports mention cobia along the beach and Broad River.</p></div></article>
-          <article class="species-card"><div class="card-body"><h3>Stripers, albies, and more</h3><p>Fall and winter bring stripers busting on top. When the ocean is calm, albies show off the beaches. Guiding beyond the local fishery has also included permit and bonefish.</p></div></article>
+          <article class="species-card"><div class="card-body"><h3>Redfish</h3><p>Redfish are what we chase most. Tailing fish in inches of water, and bull reds when the wind is up.</p></div></article>
+          <article class="species-card"><div class="card-body"><h3>Tarpon</h3><p>Summer is tarpon time. They settle in and crash bait, and by September they are getting ready for the big swim south.</p></div></article>
+          <article class="species-card"><div class="card-body"><h3>Trout</h3><p>When the cooler weather is here, it is time to head up river. No better place than the Wright River rice canals.</p></div></article>
+          <article class="species-card"><div class="card-body"><h3>Jacks</h3><p>Big jacks on a popper. Arguably the best top water bite in fishing, on spin or fly.</p></div></article>
+          <article class="species-card"><div class="card-body"><h3>Cobia</h3><p>Cobia show along the beach and the Broad River.</p></div></article>
+          <article class="species-card"><div class="card-body"><h3>Stripers, albies, and more</h3><p>You know it’s fall when stripers are busting on top. When the ocean is flat, we find albies. I have also guided for permit and bonefish beyond these waters.</p></div></article>
         </div>
       </div>
     </section>
@@ -798,9 +798,9 @@ def build_fishing(image_map: dict) -> None:
           <h2>Seasons</h2>
           <div class="prose">
             <p>September is in full swing and is without doubt my fav time to fish the low country. The red fish are chewing good, tarpon are getting ready for the big swim south and jacks have been at it as well.</p>
-            <p>Summer brings tarpon, jacks, and reds on the same stretch of water, with albies outside when the ocean lays down.</p>
-            <p>Fall and winter turn to clear water, hungry reds, and stripers. Ya have to love clear water and sunny skies.</p>
-            <p>Wind changes the plan. To tell ya the truth I rather enjoy the spinning reels when it’s called for.</p>
+            <p>In summer we have reds, jacks, and tarpon. When the ocean is flat, we find albies.</p>
+            <p>Fall and winter bring clear water, reds, and stripers. Ya have to love clear water and sunny skies.</p>
+            <p>When the wind is up, the fly gets tough. To tell ya the truth I rather enjoy the spinning reels when it’s called for.</p>
           </div>
         </div>
       </div>
@@ -810,7 +810,7 @@ def build_fishing(image_map: dict) -> None:
         ROOT / "fishing-savannah" / "index.html",
         layout(
             "Fishing Savannah",
-            "Redfish, tarpon, trout, jacks, cobia, and stripers around Savannah, Tybee Island, Hilton Head, and Beaufort with Capt. Scott Wagner.",
+            "Redfish, tarpon, trout, jacks, cobia, and stripers around Savannah, Tybee Island, Hilton Head, and Beaufort.",
             "/fishing-savannah/",
             body,
         ),
@@ -867,7 +867,7 @@ def build_about(image_map: dict) -> None:
         ROOT / "about" / "index.html",
         layout(
             "About Capt. Scott Wagner",
-            "Capt. Scott Wagner has fly fished Hilton Head, Savannah, and Beaufort for 30 years and guided full time for 25 years.",
+            "I have been Fly Fishing Hilton Head, Savannah and Beaufort for 30 years and Full Time Guide for 25 years.",
             "/about/",
             body,
         ),
@@ -887,7 +887,7 @@ def build_gallery(image_map: dict) -> None:
       <div class="wrap">
         <p class="kicker">From the boat</p>
         <h1>Gallery</h1>
-        <p class="lede">The newest photos from Capt. Scott’s trips, February 2025 through December 2026. These are his pictures from the water around Savannah and the lowcountry coast.</p>
+        <p class="lede">Photos from my trips, February 2025 through December 2026, on the water around Savannah and the lowcountry coast.</p>
       </div>
     </section>
     <section class="section">
@@ -900,7 +900,7 @@ def build_gallery(image_map: dict) -> None:
         ROOT / "gallery" / "index.html",
         layout(
             "Gallery",
-            "Recent photos from Savannah Fly Fishing Charters trips with Capt. Scott Wagner.",
+            "Photos from recent Savannah Fly Fishing Charters trips.",
             "/gallery/",
             body,
         ),
@@ -925,7 +925,7 @@ def build_videos(videos: list[dict]) -> None:
       <div class="wrap">
         <p class="kicker">On the water</p>
         <h1>Videos</h1>
-        <p class="lede">YouTube clips from Savannah Fly reports. Scott has also pointed visitors to his YouTube channel, Savannah fly.</p>
+        <p class="lede">Clips from days on the water. More on my YouTube channel, Savannah fly.</p>
       </div>
     </section>
     <section class="section">
@@ -938,7 +938,7 @@ def build_videos(videos: list[dict]) -> None:
         ROOT / "videos" / "index.html",
         layout(
             "Videos",
-            "YouTube videos from Savannah Fly Fishing Charters and Capt. Scott Wagner.",
+            "YouTube videos from days on the water with Savannah Fly Fishing Charters.",
             "/videos/",
             body,
         ),
@@ -952,7 +952,7 @@ def build_contact(image_map: dict) -> None:
       <div class="wrap">
         <p class="kicker">Book a trip</p>
         <h1>Contact</h1>
-        <p class="lede">Call, email, or send a note. Capt. Scott Wagner, Savannah, GA.</p>
+        <p class="lede">Call me, email, or send a note. Capt. Scott Wagner, Savannah, GA.</p>
       </div>
     </section>
     <section class="section">
@@ -963,7 +963,7 @@ def build_contact(image_map: dict) -> None:
           <p><strong>Email</strong><br><a href="mailto:{EMAIL}">{EMAIL}</a></p>
           <p><strong>Guide</strong><br>Capt. Scott Wagner</p>
           <p><strong>Location</strong><br>Savannah, GA</p>
-          <p>Fishing waters include Savannah, Tybee Island, Hilton Head, and Beaufort.</p>
+          <p>I fish Savannah, Tybee Island, Hilton Head, and Beaufort.</p>
           <div class="actions">
             <a class="btn btn-green" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a>
             <a class="btn btn-ghost" href="mailto:{EMAIL}">Email</a>
@@ -972,7 +972,7 @@ def build_contact(image_map: dict) -> None:
         </div>
         <div class="contact-card">
           <h2>Trip inquiry</h2>
-          <p class="muted">This form opens your email app with the note addressed to {EMAIL}. You can also call.</p>
+          <p class="muted">This form opens your email app with the note addressed to me at {EMAIL}. You can also call.</p>
           <form class="contact-form" data-contact-form>
             <label>Name <input name="name" autocomplete="name" required></label>
             <label>Phone <input name="phone" type="tel" autocomplete="tel"></label>
@@ -988,7 +988,7 @@ def build_contact(image_map: dict) -> None:
         ROOT / "contact" / "index.html",
         layout(
             "Contact",
-            "Book a Savannah fly fishing trip with Capt. Scott Wagner. Call 912-308-3700 or email Savannahfly@msn.com.",
+            "Call 912-308-3700 or email Savannahfly@msn.com to book a fly fishing trip.",
             "/contact/",
             body,
         ),
@@ -1017,7 +1017,7 @@ def build_blog(posts: list[dict], image_map: dict) -> None:
           <div class="wrap">
             <p class="kicker">Fishing reports</p>
             <h1>Blog</h1>
-            <p class="lede">{len(posts)} reports from Capt. Scott Wagner, newest first.</p>
+            <p class="lede">{len(posts)} fishing reports, newest first.</p>
           </div>
         </section>
         <section class="section">
@@ -1032,7 +1032,7 @@ def build_blog(posts: list[dict], image_map: dict) -> None:
             out,
             layout(
                 "Fishing Reports" if page == 1 else f"Fishing Reports, page {page}",
-                "Fishing reports from Capt. Scott Wagner and Savannah Fly Fishing Charters.",
+                "Fishing reports from days on the water around Savannah, Hilton Head, and Beaufort.",
                 "/blog/",
                 body,
             ),
@@ -1106,12 +1106,12 @@ def build_redirects() -> None:
         ROOT / "404.html",
         layout(
             "Page not found",
-            "That page is not on the Savannah Fly site.",
+            "That page is not on this site.",
             "/",
             """
             <section class="page-hero"><div class="wrap">
               <h1>Page not found</h1>
-              <p class="lede">The page may have moved. Try the fishing reports, gallery, or contact Capt. Scott.</p>
+              <p class="lede">That page is not here. Try the fishing reports, the gallery, or give me a call.</p>
               <div class="actions">
                 <a class="btn btn-navy" href="/">Home</a>
                 <a class="btn btn-ghost" href="/blog/">Blog</a>
