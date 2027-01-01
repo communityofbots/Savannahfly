@@ -641,13 +641,13 @@ def build_home(image_map: dict, posts: list[dict]) -> None:
           <article class="rate-card">
             <p class="meta">Half day</p>
             <p class="price">$400</p>
-            <p>4 to 6 hours. Capt. Scott notes that 4 hours is not long enough to fish, and half days often run long.</p>
+            <p>4 to 6 hours. 4 hours just isn’t long enough to fish. You will not find guide that will keep you out longer for a lower price.</p>
             <a class="btn btn-green" href="/contact/">Book a Trip</a>
           </article>
           <article class="rate-card">
             <p class="meta">Full day</p>
             <p class="price">$500</p>
-            <p>8+ hours. A full day on the water around Savannah, Tybee, Hilton Head, or Beaufort.</p>
+            <p>8+ hours. You will be tired by the time we toss in the towel.</p>
             <a class="btn btn-green" href="/contact/">Book a Trip</a>
           </article>
         </div>
@@ -659,7 +659,7 @@ def build_home(image_map: dict, posts: list[dict]) -> None:
         <div>
           <p class="kicker">Your guide</p>
           <h2>Capt. Scott Wagner</h2>
-          <p class="lede">Scott’s bio says he has fly fished Hilton Head, Savannah, and Beaufort for 30 years and guided full time for 25 years. He looks for water where fish are easier to fool, and he keeps clients out longer than a short hop to a crowded flat.</p>
+          <p class="lede">I have been Fly Fishing Hilton Head, Savannah and Beaufort for 30 years and Full Time Guide for 25 years. You will get a quality fishing trip to areas that the fish are easier to fool.</p>
           <div class="actions">
             <a class="btn btn-navy" href="/about/">About Capt. Scott</a>
           </div>
@@ -717,12 +717,12 @@ def build_trips(image_map: dict) -> None:
         <article class="rate-card">
           <p class="meta">Half day</p>
           <p class="price">$400</p>
-          <p>4 to 6 hours. From the rates page: “4 hours just isn’t long enough to fish. You will not find guide that will keep you out longer for a lower price.”</p>
+          <p>4 to 6 hours. 4 hours just isn’t long enough to fish. You will not find guide that will keep you out longer for a lower price.</p>
         </article>
         <article class="rate-card">
           <p class="meta">Full day</p>
           <p class="price">$500</p>
-          <p>8+ hours. From the rates page: “you will be tired by the time we toss in the towel.”</p>
+          <p>8+ hours. You will be tired by the time we toss in the towel.</p>
         </article>
       </div>
     </section>
@@ -732,7 +732,7 @@ def build_trips(image_map: dict) -> None:
           <h2>What a trip is built around</h2>
           <div class="prose">
             <p>Capt. Scott guides fly fishing and shallow-water sight fishing around Savannah, Tybee Island, Hilton Head, and Beaufort. Light-tackle spinning with artificial lures is also used, particularly when it is windy.</p>
-            <p>From his bio: “What you will not get from me in a charter, is a quick ride to the nearest beat up flats and back at the dock in exactly in 4hours. My half days run long, because 4 hours is just not long enough to fish. You will get a quality fishing trip to areas that the fish are easier to fool.”</p>
+            <p>What you will not get from me in a charter, is a quick ride to the nearest beat up flats and back at the dock in exactly in 4hours. My half days run long, because 4 hours is just not long enough to fish. You will get a quality fishing trip to areas that the fish are easier to fool.</p>
             <p>Booking is by phone at <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a>, email at <a href="mailto:{EMAIL}">{EMAIL}</a>, or the contact form. No online checkout is published.</p>
           </div>
           <div class="actions">
@@ -763,7 +763,7 @@ def build_fishing(image_map: dict) -> None:
       <div class="wrap">
         <p class="kicker">The lowcountry</p>
         <h1>Fishing Savannah</h1>
-        <p class="lede">Species, waters, and seasons drawn from Capt. Scott Wagner’s own reports and bio. The fish move with tide, wind, and water temperature, so a day on the water is planned around what is actually showing.</p>
+        <p class="lede">Species, waters, and seasons around Savannah, Tybee Island, Hilton Head, and Beaufort. The fish move with tide, wind, and water temperature, so a day on the water is planned around what is actually showing.</p>
       </div>
     </section>
     <section class="section">
@@ -782,12 +782,12 @@ def build_fishing(image_map: dict) -> None:
       <div class="wrap">
         <div class="section-head"><div><p class="kicker">Species</p><h2>What shows up in the reports</h2></div></div>
         <div class="species-grid">
-          <article class="species-card"><div class="card-body"><h3>Redfish</h3><p>The most frequent target in Scott’s reports, including tailing fish in inches of water and bull reds on windy days.</p></div></article>
+          <article class="species-card"><div class="card-body"><h3>Redfish</h3><p>Tailing fish in inches of water, and bull reds on windy days.</p></div></article>
           <article class="species-card"><div class="card-body"><h3>Tarpon</h3><p>Summer reports track tarpon settling in, crashing bait, and getting ready for the swim south in September.</p></div></article>
           <article class="species-card"><div class="card-body"><h3>Trout</h3><p>Cooler months and the Wright River show up in reports of trout, including fish taken upriver in the rice canals.</p></div></article>
           <article class="species-card"><div class="card-body"><h3>Jacks</h3><p>Scott has called big jacks on poppers some of the best topwater fishing around Savannah and Hilton Head.</p></div></article>
           <article class="species-card"><div class="card-body"><h3>Cobia</h3><p>Spring and early summer reports mention cobia along the beach and Broad River.</p></div></article>
-          <article class="species-card"><div class="card-body"><h3>Stripers, albies, and more</h3><p>Fall and winter reports mention stripers busting on top. When the ocean is calm, albies show off the beaches. The bio also lists permit and bonefish from guiding beyond the local fishery.</p></div></article>
+          <article class="species-card"><div class="card-body"><h3>Stripers, albies, and more</h3><p>Fall and winter bring stripers busting on top. When the ocean is calm, albies show off the beaches. Guiding beyond the local fishery has also included permit and bonefish.</p></div></article>
         </div>
       </div>
     </section>
@@ -795,12 +795,12 @@ def build_fishing(image_map: dict) -> None:
       <div class="wrap split">
         <div>{picture_html(red, "Angler holding a redfish on a marsh flat", "(max-width: 800px) 100vw, 520px") if red else ""}</div>
         <div>
-          <h2>Seasons, in Scott’s words</h2>
+          <h2>Seasons</h2>
           <div class="prose">
-            <p>September is “without doubt my fav time to fish the low country. The red fish are chewing good, tarpon are getting ready for the big swim south and jacks have been at it as well.”</p>
-            <p>Summer reports talk about tarpon, jacks, and reds sharing the same stretch of water, with albies outside when the ocean lays down.</p>
-            <p>Fall and winter reports turn to clear water, hungry reds, and stripers. In February 2026 he wrote from a Tybee trip: “Ya have to love clear water and sunny skies.”</p>
-            <p>Wind changes the plan. After a 15 mph northeast day he wrote that spinning reels still have a place: “To tell ya the truth I rather enjoy the spinning reels when it’s called for.”</p>
+            <p>September is in full swing and is without doubt my fav time to fish the low country. The red fish are chewing good, tarpon are getting ready for the big swim south and jacks have been at it as well.</p>
+            <p>Summer brings tarpon, jacks, and reds on the same stretch of water, with albies outside when the ocean lays down.</p>
+            <p>Fall and winter turn to clear water, hungry reds, and stripers. Ya have to love clear water and sunny skies.</p>
+            <p>Wind changes the plan. To tell ya the truth I rather enjoy the spinning reels when it’s called for.</p>
           </div>
         </div>
       </div>
@@ -834,7 +834,7 @@ def build_about(image_map: dict) -> None:
           <p>I have been Fly Fishing Hilton Head, Savannah and Beaufort for 30 years and Full Time Guide for 25 years. My experience goes far beyond chasing red fish. I have guided through out the southeast, including Alaska, and the Bahamas. Putting people on tarpon, reds, permit, bonefish, cobia, and jacks and many other species. This has helped me understand what works and what doesn’t work fishing.</p>
           <p>What you will not get from me in a charter, is a quick ride to the nearest beat up flats and back at the dock in exactly in 4hours. My half days run long, because 4 hours is just not long enough to fish. You will get a quality fishing trip to areas that the fish are easier to fool. This is because I pride myself on finding and fishing new areas. Just seeing fish and saying they just will not eat is not in my vocabulary.</p>
           <p>I have been the only guide in the area to put customers on Tarpon and Bull Reds consistently using fly equipment. If you are looking for a guide in Georgia and Hilton head, Beaufort, that can put you on a fish of a lifetime, and have some fun doing it, Call Me.</p>
-          <p>The author note on the fishing reports adds that he has been instrumental in developing shallow water sight casting in Georgia and South Carolina and was the first to introduce tarpon fishing on fly rod to South Carolina and Georgia.</p>
+          <p>I have been instrumental in developing shallow water sight casting in Georgia and South Carolina and have been the first to introduce Tarpon fishing on fly rod to South Carolina and Georgia.</p>
         </div>
       </div>
     </section>
@@ -853,17 +853,12 @@ def build_about(image_map: dict) -> None:
     </section>
     <section class="section">
       <div class="wrap">
-        <h2>Notes from the bio page</h2>
-        <p class="lede">These comments were published on Capt. Scott’s bio page.</p>
-        <div class="quote-list">
-          <blockquote class="quote">
-            <p>Great guide. Scott knows fly fishing and the watershed environment. Provided exciting angling and a terrific experience. One of the best!</p>
-            <cite>Adolph “Dolph” Greenberg, October 2022</cite>
-          </blockquote>
-          <blockquote class="quote">
-            <p>Scott took my girlfriend and i out to get my first redfish and he delivered. i appreciate how hard he worked to find the fish. the knowledge he has will impress the most experienced of fisherman. It was extremely grateful of him to offer up a extra coat to my girlfriend for the cold ride in. I would recommend him to anyone visiting the Savannah area</p>
-            <cite>kevin, January 2024</cite>
-          </blockquote>
+        <h2>Client notes</h2>
+        <div class="prose">
+          <p>Great guide. Scott knows fly fishing and the watershed environment. Provided exciting angling and a terrific experience. One of the best!</p>
+          <p>Adolph “Dolph” Greenberg, October 2022</p>
+          <p>Scott took my girlfriend and i out to get my first redfish and he delivered. i appreciate how hard he worked to find the fish. the knowledge he has will impress the most experienced of fisherman. It was extremely grateful of him to offer up a extra coat to my girlfriend for the cold ride in. I would recommend him to anyone visiting the Savannah area</p>
+          <p>kevin, January 2024</p>
         </div>
       </div>
     </section>
