@@ -2,7 +2,9 @@
 
 Draft rebuild of [savannahfly.com](https://savannahfly.com) for Capt. Scott Wagner, Savannah, GA.
 
-This is a static site. Cloudflare Pages can serve it with **no build step**.
+This is a static site. Cloudflare can serve it with **no build step**.
+
+Preview: [https://savannahfly.nicholas-hallusmc.workers.dev](https://savannahfly.nicholas-hallusmc.workers.dev)
 
 ## Cloudflare Pages
 
@@ -15,6 +17,8 @@ This is a static site. Cloudflare Pages can serve it with **no build step**.
 | Root directory | `/` |
 
 The generated HTML, CSS, JS, and optimized images live at the repo root. If Pages is already set to deploy the repository root, it will serve `index.html` as-is.
+
+The connected Cloudflare project for this repo is Workers Builds (`savannahfly`). A push to `main` deploys that project from the repository root with an empty build command.
 
 ## Pages on the site
 
